@@ -1,0 +1,42 @@
+# --- Go ---
+# Binários compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Diretórios de build/cache
+/bin/
+/build/
+/dist/
+/tmp/
+/vendor/
+/coverage.out
+
+# Arquivos de dependências
+go.sum
+
+# --- Ambiente ---
+# Arquivo de variáveis de ambiente
+.env
+.env.*
+
+# --- IDEs e editores ---
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains (GoLand, IntelliJ, etc.)
+.idea/
+*.iml
+
+# Outros
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+/postgres_data/
+/pgadmin_data/
